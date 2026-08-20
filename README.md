@@ -27,11 +27,11 @@ O algoritmo realiza os seguintes passos para o ensalamento:
 *   Um ambiente de desenvolvimento configurado para compilar C (ex: GCC, Visual Studio Code ou CodeBlocks).
 
 ### Configuração do Arquivo de Entrada
-Crie um arquivo chamado `input.txt` no mesmo diretório do executável contendo os dados no seguinte formato[cite: 19]:
-*   `n` (Número total de disciplinas)[cite: 19]
-*   Para cada disciplina, uma linha com: `id` `início` `fim` `tamanho_da_turma`[cite: 16, 19]
-*   `m` (Número total de salas)[cite: 19]
-*   Para cada sala, uma linha com: `id` `capacidade`[cite: 16, 19]
+Crie um arquivo chamado `input.txt` no mesmo diretório do executável contendo os dados no seguinte formato:
+*   `n` (Número total de disciplinas)
+*   Para cada disciplina, uma linha com: `id` `início` `fim` `tamanho_da_turma`
+*   `m` (Número total de salas)
+*   Para cada sala, uma linha com: `id` `capacidade`
 
 **Exemplo de `input.txt`:**
 ```text
